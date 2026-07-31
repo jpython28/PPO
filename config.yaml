@@ -1,0 +1,28 @@
+env_name: CartPole-v1
+discount: 0.99
+gae_coefficient: 0.95
+clip_range: 0.2
+value_loss_weight: 0.5
+entropy_weight: 0.01
+num_steps: 100000
+actor_start_lr: 0.0002
+actor_end_lr: 0.0
+actor_lr_decay_steps: 100000
+critic_start_lr: 0.0005
+critic_end_lr: 0.0005
+critic_lr_decay_steps: 100000
+batch_envs: 4
+batch_steps_per_env: 5000
+epochs_per_batch: 8
+minibatch_size: 32
+eval_episodes: 10
+
+model:
+  num_observations: 4
+  num_actions: 2
+  policy_hidden_layers:
+  - 16
+  - 8
+  critic_hidden_layers: 
+  - 16
+  - 8
